@@ -11,6 +11,10 @@ const AuthProvider = ({ children }) => {
     }
   });
 
+  const login = (email) => {
+    setUser({email})
+  }
+
   //? store the user credential in the local storage
   useEffect(() => {
     localStorage.setItem("user", JSON.stringify(user));
@@ -21,7 +25,7 @@ const AuthProvider = ({ children }) => {
   };
 
   return (
-    <AuthContext.Provider value={{ user, logout }}>
+    <AuthContext.Provider value={{ user, logout, login }}>
       {children}
     </AuthContext.Provider>
   );

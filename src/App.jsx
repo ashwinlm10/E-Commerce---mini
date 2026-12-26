@@ -8,6 +8,8 @@ import NotFound from "./pages/NotFound";
 import Products from "./pages/Products";
 import ProductDetails from "./pages/ProductDetails";
 import Cart from "./pages/Cart";
+import Register from "./pages/Register";
+import Login from "./pages/Login";
 
 
 const App = () => {
@@ -22,6 +24,8 @@ const App = () => {
           <Route path="/products" element={<Products/>}/>
           <Route path="/products/:id" element={<ProductDetails/>}/>
           <Route path="/cart" element={<Cart/>}/>
+          <Route path="/register" element={<Register/>}/>
+          <Route path="/login" element={<Login/>}/>
           <Route path="*" element={<NotFound/>}/>
         </Routes>
       </div>
